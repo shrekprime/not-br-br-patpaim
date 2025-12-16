@@ -1,0 +1,300 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fdfdfd;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 80px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff7a45;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.btn {
+  background: #ff7a45;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: #ff7a45;
+}
+
+.hero-text p {
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.hero-img img {
+  width: 420px;
+}
+
+/* SECOND BLOCK */
+.info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px;
+}
+
+.info-img img {
+  width: 380px;
+}
+
+.info-text {
+  max-width: 450px;
+}
+
+.info-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.info-text span {
+  color: #ff7a45;
+}
+
+.info-text p {
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.hero {
+  display: flex;
+}
+/* TOP RESTAURANT */
+.restaurant {
+  padding: 80px;
+  text-align: center;
+}
+
+.restaurant h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.restaurant span {
+  color: #ff7a45;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  width: 220px;
+  padding: 12px;
+  border-radius: 18px;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 12px 0 4px;
+}
+
+.card p {
+  font-size: 13px;
+}
+
+.card button {
+  margin-top: 10px;
+  background: #ff7a45;
+  border: none;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+/* MOBILE APP */
+.app {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px;
+}
+
+.app-text {
+  max-width: 450px;
+}
+
+.app-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.app-text span {
+  color: #ff7a45;
+}
+
+.app-img img {
+  width: 350px;
+}
+
+/* SUBSCRIBE */
+.subscribe {
+  background: #ff7a45;
+  padding: 60px;
+  text-align: center;
+  color: white;
+  border-radius: 30px;
+  margin: 80px;
+}
+
+.subscribe-box {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+}
+
+.subscribe-box input {
+  width: 300px;
+  padding: 15px;
+  border-radius: 30px 0 0 30px;
+  border: none;
+  outline: none;
+}
+
+.subscribe-box button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 0 30px 30px 0;
+  background: white;
+  color: #ff7a45;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: gray;
+  margin-top: 6px;
+}
+
+.time .arrow {
+  margin-left: auto; /* уводит стрелку вправо */
+  color: #ff7a45;
+  font-weight: bold;
+}
+@media (max-width: 768px) {
+  /* HEADER */
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* HERO */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero-img img {
+    width: 280px;
+    margin-top: 25px;
+  }
+
+  /* TOP RESTAURANT */
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+    max-width: 320px;
+  }
+
+  /* MOBILE APP */
+  .app {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .app-img img {
+    width: 260px;
+    margin-top: 20px;
+  }
+
+  /* SUBSCRIBE */
+  .subscribe {
+    margin: 40px 20px;
+    padding: 40px 20px;
+  }
+
+  .subscribe-box {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .subscribe-box input {
+    width: 100%;
+    border-radius: 30px;
+  }
+
+  .subscribe-box button {
+    border-radius: 30px;
+    width: 100%;
+  }
+}
